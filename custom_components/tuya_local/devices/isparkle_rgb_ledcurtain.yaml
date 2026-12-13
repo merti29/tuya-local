@@ -86,3 +86,26 @@ entities:
             value: true
           - dps_val: true
             value: false
+  - entity: select
+    name: Color
+    dps:
+      - id: 101
+        type: string
+        name: option
+        mapping:
+          - dps_val: R
+            value: Red
+          - dps_val: RG
+            value: Yellow
+          - dps_val: G
+            value: Green
+          - dps_val: GB
+            value: Cyan
+          - dps_val: B
+            value: Blue
+          - dps_val: RB
+            value: Magenta
+          - dps_val: RGB
+            value: White
+          - dps_val: Color
+            value: Multicolor
